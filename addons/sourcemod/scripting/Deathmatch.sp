@@ -7,7 +7,7 @@
 #include <cstrike>
 #include <clientprefs>
 
-#define PLUGIN_VERSION "1.0.2"
+#define PLUGIN_VERSION "1.0.3"
 #define CHAT_PREFIX "\x04[DM]\x01 "
 
 // Spawn points closer than this to an admin are the ones sm_dm_spawn_remove deletes
